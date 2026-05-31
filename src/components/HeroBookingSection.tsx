@@ -15,7 +15,7 @@ const trustBadges = [
 export function HeroBookingSection() {
   return (
     <>
-      <section className="relative hero-pattern road-lines text-white overflow-hidden pb-16">
+      <section className="relative hero-pattern-light road-lines text-gray-900 overflow-hidden pb-16">
         <div className="absolute inset-0 overflow-hidden pointer-events-none">
           <div className="absolute -top-24 -right-24 w-[500px] h-[500px] bg-brand/20 rounded-full blur-3xl" />
           <div className="absolute -bottom-32 -left-32 w-[400px] h-[400px] bg-accent/15 rounded-full blur-3xl" />
@@ -24,7 +24,7 @@ export function HeroBookingSection() {
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 pt-10 lg:pt-14 pb-8">
           <div className="grid lg:grid-cols-[1fr,420px] xl:grid-cols-[1fr,460px] gap-10 lg:gap-12 items-start">
             <div className="space-y-7 animate-fade-in-up">
-              <div className="inline-flex items-center gap-2.5 px-4 py-1.5 bg-white/10 border border-white/20 rounded-full text-sm font-medium backdrop-blur-sm">
+              <div className="inline-flex items-center gap-2.5 px-4 py-1.5 bg-white border border-gray-200 rounded-full text-sm font-medium text-gray-900 shadow-sm">
                 <span className="relative flex h-2 w-2">
                   <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75" />
                   <span className="relative inline-flex rounded-full h-2 w-2 bg-green-400" />
@@ -32,15 +32,12 @@ export function HeroBookingSection() {
                 Available 24/7 in Coimbatore
               </div>
 
-              <h1 className="font-display text-3xl sm:text-4xl lg:text-[2.75rem] font-bold leading-[1.15] tracking-tight">
+              <h1 className="font-display text-3xl sm:text-4xl lg:text-[2.75rem] font-bold leading-[1.15] tracking-tight text-gray-900">
                 One Way Taxi &amp;{" "}
-                <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-light to-emerald-200">
-                  Outstation Cab
-                </span>{" "}
-                in Coimbatore
+                <span className="text-gray-900">Outstation Cab</span> in Coimbatore
               </h1>
 
-              <p className="text-base sm:text-lg text-gray-300 leading-relaxed max-w-xl">
+              <p className="text-base sm:text-lg text-gray-900 leading-relaxed max-w-xl">
                 Book reliable one way taxi, drop taxi, round trip, airport taxi and outstation
                 cab from Coimbatore — transparent fare, verified drivers, instant phone &amp;
                 WhatsApp support.
@@ -53,7 +50,7 @@ export function HeroBookingSection() {
                   </svg>
                   Check Fare
                 </Link>
-                <a href={getPhoneLink()} className="inline-flex items-center gap-2 px-5 py-3 font-semibold text-sm text-white border border-white/25 rounded-[0.625rem] hover:bg-white/10 transition-all backdrop-blur-sm">
+                <a href={getPhoneLink()} className="inline-flex items-center gap-2 px-5 py-3 font-semibold text-sm text-gray-900 border border-gray-300 rounded-[0.625rem] hover:bg-gray-100 transition-all bg-white">
                   <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
                   </svg>
@@ -73,7 +70,7 @@ export function HeroBookingSection() {
                 {trustBadges.map((badge, i) => (
                   <div
                     key={badge.text}
-                    className={`flex items-center gap-2 px-3 py-2.5 bg-white/5 border border-white/10 rounded-xl text-xs sm:text-sm text-gray-200 backdrop-blur-sm animate-fade-in-up stagger-${i + 1}`}
+                    className={`flex items-center gap-2 px-3 py-2.5 bg-white border border-gray-200 rounded-xl text-xs sm:text-sm text-gray-900 shadow-sm animate-fade-in-up stagger-${i + 1}`}
                   >
                     <span className="text-base">{badge.icon}</span>
                     {badge.text}
